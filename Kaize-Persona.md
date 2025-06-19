@@ -1,4 +1,4 @@
-# Persona 2 Kaize - The Restaurant Owner
+# Persona 2: Kaize - The Restaurant Owner
 
 Kaize, a 31-year-old restaurant owner from Osaka, is facing a big challenge: fixing up his well-loved Umami Grill without closing it. His five-year-old restaurant needs updates—from old-looking decor to a kitchen that doesn’t work well—but Kaize has little experience with renovations and feels unsure about where to start. He's okay with simple tech tools, but finds it hard to manage design choices, talk with builders, and stick to a tight budget, all while keeping the place running. With only ¥3 million to spend, he can’t afford mistakes, so every step must be planned carefully.
 
