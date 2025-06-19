@@ -14,18 +14,13 @@ He wants a website where he can:
 
  3. Save favorites to a personal collection for easy access later.
 
-**Age**:23
+**Age**:23<br>
+**Occupation**: University Student (Graphic Design)<br>
+**Tech Comfort**: Very High<br>
+**Goals**: Find unique, high-quality anime wallpapers without hassle<br>
+**Pain Points**: Blurry pictures, annoying ads, and hard-to-use tags.
 
-**Occupation**: University Student (Graphic Design)
-
-**Tech Comfort**: Very High
-
-**Goals**: Find unique, high-quality anime wallpapers without hassle
-
-**Pain Points**: Low-res images, intrusive ads, poor tagging systems
-
-
-Scenario – Finding the Perfect Wallpaper
+### Scenario – Finding the Perfect Wallpaper
 
 Riku loves anime and wants a new phone wallpaper from Jujutsu Kaisen. He goes to his favorite wallpaper site, AnimeWall Haven. First, he searches for "Jujutsu Kaisen." Then he uses filters to find exactly what he needs: wallpapers in the right size for his phone (1440x3200), with a dark background, and fan-made art (not screenshots). The site shows him good quality options. He picks one to see it full-size and checks that it has no watermarks. Happy with his choice, he downloads it right away—no login required. He sees another cool wallpaper but doesn't need it now, so he saves it to his favorites for later. In just two minutes, Riku gets a great new wallpaper that fits his phone perfectly. Now he can easily find his saved favorites next time he wants to change his wallpaper.
 
